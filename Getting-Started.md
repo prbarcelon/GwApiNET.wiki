@@ -17,8 +17,59 @@ Each API response from GW2 will be broken down into an Entry. There could be mul
 
 ## API Listening
 Dynamic Events API
-* `events.json` - GwApi.GetEvents(int,int,Guid?,bool)
-* `event_names.json` - GwApi.GetEventNames(bool)
-* `map_names.json` - GwApi.GetMapNames(bool)
-* `world_names.json` - GwApi.GetWorldNames(bool)
-* `event_details.json` - GwApi.GetEventDetails(Guid, bool) and GwApi.GetEventDetails(string, bool)
+* `events.json`
+  * GwApi.GetEvents(int,int,Guid?,bool)
+* `event_names.json`
+  * GwApi.GetEventNames(bool)
+* `map_names.json`
+  * GwApi.GetMapNames(bool)
+* `world_names.json`
+  * GwApi.GetWorldNames(bool)
+* `event_details.json`
+  * GwApi.GetEventDetails(Guid, bool)
+  * GwApi.GetEventDetails(string, bool)
+
+WvW API
+* `wvw/matches.json`
+  * GwApi.GetMatches(bool)
+* `wvw/match_details.json`
+  * GwApi.GetMatchDetails(string, bool)
+* `wvw/objective_names.json`
+  * GwApi.GetObjectiveNames(bool)
+
+Item and Recipe Database API
+* `items.json`
+  * GwApi.GetItemIds(bool)
+* `item_details.json`
+  * GwApi.GetItemDetails(int, bool)
+* `recipes.json`
+  * GwApi.GetRecipeIds(bool)
+* `recipe_details.json`
+  * GwApi.GetRecipeDetails(int, bool)
+
+Guild API
+* `guild_details.json`
+  * GwApi.GetGuildDetailsByName(string, bool)
+GwApi.GetGuildDetailsById(string, bool)
+GwApi.GetGuildDetailsById(Guid, bool)
+
+Map API
+* `continents.json`
+  * GwApi.GetContinents(bool)
+* `maps.json`
+  * GwApi.GetMap(bool) and GwApi.GetMap(int, bool)
+* `map_floor.json`
+  * GwApi.GetMapFloor(int, int, bool)
+
+Miscellaneous APIs
+* `colors.json`
+  * GwApi.GetColors(bool)
+* `build.json`
+  * GwApi.GetBuildNumber()
+* `files.json`
+  * GwApi.GetFiles(bool)
+
+Render Service API
+* `images (.jpg or .png)`
+  * GwApi.GetRenderServiceAssetEntry(string, int, string, bool)
+GwApi.GetRenderServiceAssetEntry(FileEntry, string, bool)

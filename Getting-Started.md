@@ -14,3 +14,11 @@ All data is expected to come in three different forms.
 * EntryDictionary\<key, Entry\>
 
 Each API response from GW2 will be broken down into an Entry. There could be multiple Entry values returned from one API request. If there is more than 1 Entry returned, it will be returned in an EntryCollection or EntryDictionary. The EntryCollection implements the IList\<T\> interface, as such it will be compatible where IList\<T\> or IEnumerable\<T\> is required. The EntryDictionary implements IDictionary\<T\>, as such it is interchangeable with IDictionary\<T\> and IEnumerable\<T\> as well.
+
+## API Listening
+Dynamic Events API
+* `events.json` - GwApi.GetEvents(int,int,Guid?,bool)
+* `event_names.json` - GwApi.GetEventNames(bool)
+* `map_names.json` - GwApi.GetMapNames(bool)
+* `world_names.json` - GwApi.GetWorldNames(bool)
+* `event_details.json` - GwApi.GetEventDetails(Guid, bool) and GwApi.GetEventDetails(string, bool)
